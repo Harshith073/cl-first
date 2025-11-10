@@ -1,0 +1,55 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Documentation
+README.md
+CHANGELOG.md
+LICENSE
+
+# Dependencies
+node_modules
+venv
+.venv
+__pycache__
+*.pyc
+
+# Testing
+coverage
+.pytest_cache
+test-results
+playwright-report
+
+# Build
+.next
+dist
+build
+out
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs
+*.log
+
+# Database
+*.db
+*.sqlite
+
+# Misc
+.mypy_cache
+.ruff_cache
